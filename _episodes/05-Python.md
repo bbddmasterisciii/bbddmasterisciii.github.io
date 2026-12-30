@@ -179,4 +179,4 @@ keypoints:
 > {: .bash}
 >
  {: .callout}
-{% include asciinema_video.html cast_url='/files/casts/clinvar_20230113.cast' %} 
+<!-- {% include asciinema_video.html cast_url='/files/casts/clinvar_20230113.cast' %}  -->
