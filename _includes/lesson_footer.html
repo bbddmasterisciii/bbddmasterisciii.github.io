@@ -5,8 +5,13 @@
   <div class="row">
     <div class="col-md-6 copyright" align="left">
 	{% if site.carpentry == "swc" %}
-	Copyright &copy; 2019–{{ 'now' | date: "%Y" }}
-	<a href="https://orcid.org/0000-0002-0621-9914" target="_blank">Eduardo Andrés</a> &amp; <a href="https://orcid.org/0000-0002-4806-5140" target="_blank">José Mª Fernández</a>
+	Copyright &copy; 2026–{{ 'now' | date: "%Y" }}
+	<a href="https://orcid.org/0000-0002-9948-5073" target="_blank">Jose Manuel Rodríguez</a>
+        <br>
+	Copyright &copy; 2019–2025
+	Jose Manuel Rodríguez</a> &amp;
+	<a href="https://orcid.org/0000-0002-0621-9914" target="_blank">Eduardo Andrés</a> &amp;
+	<a href="https://orcid.org/0000-0002-4806-5140" target="_blank"> José Mª Fernández</a>
         <br>
 	Copyright &copy; 2018–2019
 	<a href="{{ site.carpentries_site }}">The Carpentries</a>
@@ -28,7 +33,7 @@
 	{% endif %}
     </div>
     <div class="col-md-6 help-links" align="right">
-	{% if page.source %}
+	<!-- {% if page.source %}
 	{% if page.source == "Rmd" %}
 	<a href="{{site.github.repository_url}}/edit/gh-pages/{{page.path|replace: "_episodes", "_episodes_rmd" | replace: ".md", ".Rmd"}}">Edit on GitHub</a>
 	{% endif %}
@@ -37,7 +42,7 @@
 	{% endif %}
 	/
 	<a href="{{ site.github.repository_url }}/blob/gh-pages/CONTRIBUTING.md">Contributing</a>
-	/
+	/ -->
 	<a href="{{ site.github.repository_url }}/">Source</a>
 	/
 	<a href="{{ site.github.repository_url }}/blob/gh-pages/CITATION">Cite</a>

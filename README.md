@@ -22,3 +22,32 @@ Maintainer(s):
 * [Jane Wyngaard](https://github.com/r4space)
 
 [lesson-example]: https://carpentries.github.io/lesson-example/
+
+
+## Run the website locally
+
+You can preview the Jekyll website locally without publishing changes to GitHub Pages.
+
+**Requirements:** Ruby 3.x and Bundler.
+
+1. Install the dependencies:
+    ```bash
+    bundle install
+    ```
+
+2. Check the local configuration in `_config.yml`. If necessary, temporarily update the repository settings to match your local GitHub repository.
+    ```yaml
+    # Please don't change it: <USERNAME>/<PROJECT> is correct.
+    # repository: <USERNAME>/<PROJECT>
+    repository: bbddmasterisciii/bbddmasterisciii.github.io
+    ```
+    **Do not commit this temporary configuration change**; restore the original file before committing or pushing changes.
+
+3. Start the local Jekyll server:
+    ```bash
+    bundle exec jekyll serve --livereload
+    ```
+
+4. Open [http://localhost:4000](http://localhost:4000) in your browser. The page will automatically reload when you modify the website files.
+
+All changes can be previewed locally without committing or pushing anything to the remote repository.

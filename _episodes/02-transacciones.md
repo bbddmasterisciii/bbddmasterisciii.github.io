@@ -53,7 +53,7 @@ Si una base de datos tiene unas tablas bien definidas, su mantenimieto y actuali
 >Normalmente se crea una columna especial para incluir la clave primaria, que en la mayoría de las tablas llaman "id" o "id_nombretabla". Los valores de los registros suelen ser números enteros que identifican a cada uno de los registros que se crean en la tabla.
 >Como habeis visto arriba, lo normal es crear las columnas de la tabla, y posteriormente indicamos mediante la instrucción `PRIMARY KEY` la columna que debe ser la clave primaria. 
 > ~~~sql
->PRIMARY KEY (accnumber),
+>PRIMARY KEY (id_nombretabla),
 > ~~~
 > {: .sql}
 >Al crear esta columna debemos ponerle la instrucción **NOT NULL** para que pueda ser una clave primaria. No tendría lógica crear un campo de tanta importancia y permitir que sea **NULL**.

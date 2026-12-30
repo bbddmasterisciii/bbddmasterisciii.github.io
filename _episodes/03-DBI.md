@@ -42,7 +42,7 @@ a nuestro ordenador y lo usaremos junto con el programa recién estudiado para i
 >
 {: .callout}
 
-{% include asciinema_video.html cast_url='/files/casts/20230112-BBDD.cast' %} 
+<!-- {% include asciinema_video.html cast_url='/files/casts/20230112-BBDD.cast' %}  -->
 
 
 >## 3. Creación de un fichero desde Python, usando información de la base de datos

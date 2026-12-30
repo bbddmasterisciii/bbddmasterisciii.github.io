@@ -7,7 +7,6 @@
 '''
 
 import sys
-import re
 import sqlite3 as dbi
 
 '''

@@ -10,7 +10,7 @@
 carpentry: "swc"
 
 # Overall title for pages.
-title: "Databases, SQL and Python (2025 edition)"
+title: "Databases, SQL and Python (2026-2027)"
 
 
 #------------------------------------------------------------
@@ -23,10 +23,11 @@ kind: "lesson"
 # Magic to make URLs resolve both locally and on GitHub.
 # See https://help.github.com/articles/repository-metadata-on-github-pages/.
 # Please don't change it: <USERNAME>/<PROJECT> is correct.
-repository: <USERNAME>/<PROJECT>
+# repository: <USERNAME>/<PROJECT>
+repository: bbddmasterisciii/bbddmasterisciii.github.io
 
 # Email address, no mailto:
-email: "eduardo.andres@csic.es,jose.m.fernandez@bsc.es?subject=Question about 'Databases, SQL and Python'"
+email: "jmrodriguezc@cnic.es?subject='Question about Databases, SQL and Python'"
 
 # Sites.
 amy_site: "https://amy.software-carpentry.org/workshops"
