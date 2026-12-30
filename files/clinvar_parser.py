@@ -25,15 +25,6 @@ import re
 
 CLINVAR_TABLE_DEFS = [
 """
-CREATE TABLE IF NOT EXISTS gene (
-	gene_id INTEGER NOT NULL,
-	gene_symbol TEXT NOT NULL,
-	HGNC_ID TEXT NOT NULL,
-	PRIMARY KEY (gene_symbol)
-) STRICT
-"""
-,
-"""
 CREATE TABLE IF NOT EXISTS variant (
 	ventry_id INTEGER PRIMARY KEY AUTOINCREMENT,
 	allele_id INTEGER NOT NULL,
@@ -65,18 +56,6 @@ CREATE INDEX assembly_variant ON variant(assembly)
 ,
 """
 CREATE INDEX gene_symbol_variant ON variant(gene_symbol)
-"""
-,
-"""
-CREATE TABLE IF NOT EXISTS gene2variant (
-	gene_symbol TEXT NOT NULL,
-	ventry_id INTEGER NOT NULL,
-	PRIMARY KEY (ventry_id, gene_symbol),
-	FOREIGN KEY (gene_symbol) REFERENCES gene(gene_symbol)
-		ON DELETE CASCADE ON UPDATE CASCADE,
-	FOREIGN KEY (ventry_id) REFERENCES variant(ventry_id)
-		ON DELETE CASCADE ON UPDATE CASCADE
-) STRICT
 """
 ,
 """
@@ -152,7 +131,7 @@ def open_clinvar_db(db_file):
 def store_clinvar_file(db,clinvar_file):
 	with gzip.open(clinvar_file,"rt",encoding="utf-8") as cf:
 		headerMapping = None
-		known_genes = set()
+
 		# This variable teaches the code that the file being
 		# parsed has new VCF coordinate, reference and alternate
 		# allele columns
@@ -243,21 +222,6 @@ def store_clinvar_file(db,clinvar_file):
 					
 					# The autoincremented value is got here
 					ventry_id = cur.lastrowid
-					
-					## Table gene
-					#gene_id = columnValues[headerMapping["GeneID"]]
-					#gene_symbol = columnValues[headerMapping["GeneSymbol"]]
-					#HGNC_ID = columnValues[headerMapping["HGNC_ID"]]
-					#
-					#if gene_id not in known_genes:
-					#	cur.execute("""
-					#		INSERT INTO gene(
-					#			gene_id,
-					#			gene_symbol,
-					#			hgnc_id)
-					#		VALUES(?,?,?)
-					#	""", (gene_id,gene_symbol,HGNC_ID))
-					#	known_genes.add(gene_id)
 					
 					# Clinical significance
 					significance = columnValues[headerMapping["ClinicalSignificance"]]
